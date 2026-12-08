@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Anime AutoPlay",
-  "version": "6.3.0",
+  "version": "6.3.1",
   "description": "Autoplay for anime sites — countdown, intro skip, fullscreen, player memory.",
   "permissions": ["storage"],
   "background": {
