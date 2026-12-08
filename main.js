@@ -512,6 +512,9 @@
     return next;
   }
   function lowerMainVolume() {
+    // Ducking desactivado (ver player.js): no tocar el volumen al mostrar la cuenta atrás.
+    return;
+    // eslint-disable-next-line no-unreachable
     try {
       mainOrigVolumes = [];
       document.querySelectorAll('video').forEach(v => {

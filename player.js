@@ -634,6 +634,11 @@
   }
 
   function lowerVolume() {
+    // Ducking desactivado: no bajamos el volumen del reproductor al mostrar la cuenta
+    // atrás. Si lo hacíamos, reproductores que recuerdan el volumen (DMpro, etc.)
+    // guardaban ese 50% y el episodio siguiente arrancaba más bajo (efecto acumulativo).
+    return;
+    // eslint-disable-next-line no-unreachable
     try {
       origVolumes = [];
       const videos = document.querySelectorAll('video');
